@@ -1,0 +1,22 @@
+{
+  "name": "听读 · 文本同步朗读",
+  "short_name": "听读",
+  "description": "上传音频与对应文本，播放时逐句高亮，支持循环播放。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
