@@ -1,0 +1,36 @@
+{
+  "tracks": [
+    {
+      "id": "track-06",
+      "title": "第06篇 · 叙述爱的无穷种方式",
+      "audio": "tracks/track-06.mp3",
+      "text": "tracks/track-06.txt",
+      "createdAt": 1798816852428,
+      "updatedAt": 1798816852428
+    },
+    {
+      "id": "track-08",
+      "title": "第08篇 · 60年的不二情书",
+      "audio": "tracks/track-08.mp3",
+      "text": "tracks/track-08.txt",
+      "createdAt": 1798816903644,
+      "updatedAt": 1798816903644
+    },
+    {
+      "id": "track-13",
+      "title": "第13篇 · 两个傻子的乡村",
+      "audio": "tracks/track-13.mp3",
+      "text": "tracks/track-13.txt",
+      "createdAt": 1798816954220,
+      "updatedAt": 1798816954220
+    },
+    {
+      "id": "track-16",
+      "title": "第16篇 · 我要上学",
+      "audio": "tracks/track-16.mp3",
+      "text": "tracks/track-16.txt",
+      "createdAt": 1798817006990,
+      "updatedAt": 1798817006990
+    }
+  ]
+}
